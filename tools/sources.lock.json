@@ -1,24 +1,24 @@
 {
-  "version": "0.1.3",
-  "contentHash": "sha256-63906d165985a81c6cc61efdb3afc9eeeae1d359b2e1fc89dcafc2fca209846e",
+  "version": "0.1.4",
+  "contentHash": "sha256-a3cbfb0e3d9ce89fc7f13c0699a92c1aa492a7aa883e9a799aedccacd8e7181d",
   "sources": {
     "shidashi": {
       "repo": "dipterix/shidashi",
       "ref": "main",
-      "sha": "6e9db32db5c1c82d1b42779c041ec6f5d3ebd89f",
-      "committed": "2026-10-11T18:26:57-04:00"
+      "sha": "f485ac4886ae3b3fcff12300765f12602b8eb4b0",
+      "committed": "2026-10-15T00:23:12-04:00"
     },
     "threeBrain": {
       "repo": "dipterix/threeBrain",
       "ref": "master",
-      "sha": "e41ac9e2d25364d6ed4a82bcea62809543254410",
-      "committed": "2026-10-14T14:26:35-04:00"
+      "sha": "5456312b8dfa44056bee27449d4d03d4f4246023",
+      "committed": "2026-10-18T17:53:09-05:00"
     },
     "rave-pipelines": {
       "repo": "rave-ieeg/rave-pipelines",
       "ref": "main",
-      "sha": "6cadd37079b2ba7fff94e104515ad24a257c1b86",
-      "committed": "2026-10-08T12:51:19-04:00"
+      "sha": "f1efcbfb9040cd309865da1460316dfa3866beb2",
+      "committed": "2026-10-16T20:32:56-04:00"
     }
   }
 }
