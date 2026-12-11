@@ -1,6 +1,6 @@
 {
-  "version": "0.1.5",
-  "contentHash": "sha256-11e05224ed861f5d514433aacb55ceb602559408d46dfd217714e9d26df0eb3c",
+  "version": "0.1.6",
+  "contentHash": "sha256-45434f2e9df34f6430fbf6d56d55162d4a9a8597adb6918bfe3b490820eb8435",
   "sources": {
     "shidashi": {
       "repo": "dipterix/shidashi",
@@ -11,8 +11,8 @@
     "threeBrain": {
       "repo": "dipterix/threeBrain",
       "ref": "master",
-      "sha": "32f77b64dca30e81c45e48a323375cb33b2c66da",
-      "committed": "2026-12-08T21:51:11-05:00"
+      "sha": "ba82b5fb502810d03f8b026f8ff354b460cee459",
+      "committed": "2026-12-10T22:15:47-05:00"
     },
     "rave-pipelines": {
       "repo": "rave-ieeg/rave-pipelines",
